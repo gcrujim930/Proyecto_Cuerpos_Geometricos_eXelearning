@@ -1,0 +1,1347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260407173439IU2KHD</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260407173439CJDEII</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Proyecto_maqueta_Cuerpos_geométricos.elp</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Proyecto maqueta de cuerpos geométricos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Gracia María Cruz Jiménez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto de cuerpos geométricos para el alumnado de cuarto de primaria donde se trabajará en grupo con herramientas digitales.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775496003261</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnnge5oc-orydmc8jx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Portada</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnnge5oc-orydmc8jx</odePageId>
+      <odeBlockId>block-1775478358528-6uxwxni2m</odeBlockId>
+      <blockName>Situación de aprendizaje: Conocemos los cuerpos geométricos</blockName>
+      <iconName>think_alt</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnnge5oc-orydmc8jx</odePageId>
+          <odeBlockId>block-1775478358528-6uxwxni2m</odeBlockId>
+          <odeIdeviceId>idevice-1775478358491-q2ghk93rz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Bienvenidos/as a este proyecto donde aprenderemos sobre los cuerpos geométricos. A lo largo de estas actividades trabajaremos en equipo, investigaremos y crearemos un producto final muy interesante.</p>
+<p>En este proyecto vamos a descubrir los diferentes cuerpos geométricos a través de actividades prácticas y creativas. Además, utilizaremos materiales reciclados para construir nuestras propias figuras y herramientas digitales para presentar nuestro trabajo final.</p>
+<p style="text-align: center;"><a href="https://canva.link/ipswyfkp0yieqhf" title="Imagen elaborada con Canva">https://canva.link/ipswyfkp0yieqhf</a></p>
+<p style="text-align: right;"><em>"Imagen elaborada con Canva".</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775478358491-q2ghk93rz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Bienvenidos/as a este proyecto donde aprenderemos sobre los cuerpos geométricos. A lo largo de estas actividades trabajaremos en equipo, investigaremos y crearemos un producto final muy interesante.</p>\n<p>En este proyecto vamos a descubrir los diferentes cuerpos geométricos a través de actividades prácticas y creativas. Además, utilizaremos materiales reciclados para construir nuestras propias figuras y herramientas digitales para presentar nuestro trabajo final.</p>\n<p style=\"text-align: center;\"><a href=\"https://canva.link/ipswyfkp0yieqhf\" title=\"Imagen elaborada con Canva\">https://canva.link/ipswyfkp0yieqhf</a></p>\n<p style=\"text-align: right;\"><em>\"Imagen elaborada con Canva\".</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnnge5oh-3jtqyr77m</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnnge5oh-3jtqyr77m</odePageId>
+      <odeBlockId>block-1775481748067-zae7tk4zb</odeBlockId>
+      <blockName>Un proyecto para crear, construir y aprender.</blockName>
+      <iconName>arts</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnnge5oh-3jtqyr77m</odePageId>
+          <odeBlockId>block-1775481748067-zae7tk4zb</odeBlockId>
+          <odeIdeviceId>idevice-1775481748065-idt32slz3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Hola, exploradores y exploradoras! 👋</p>
+<p>Vamos a comenzar un proyecto muy divertido en el que aprenderemos sobre los cuerpos geométricos. A lo largo de este trabajo, investigaremos, construiremos figuras con materiales reciclados y utilizaremos herramientas digitales para mostrar todo lo que hemos aprendido.</p>
+<p>Trabajaremos en equipo, compartiremos ideas y desarrollaremos nuestra creatividad. Al final del proyecto, seremos capaces de reconocer y construir diferentes cuerpos geométricos en nuestro entorno.</p>
+<p>¿Estáis preparados para empezar? 🚀</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775481748065-idt32slz3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Hola, exploradores y exploradoras! 👋</p>\n<p>Vamos a comenzar un proyecto muy divertido en el que aprenderemos sobre los cuerpos geométricos. A lo largo de este trabajo, investigaremos, construiremos figuras con materiales reciclados y utilizaremos herramientas digitales para mostrar todo lo que hemos aprendido.</p>\n<p>Trabajaremos en equipo, compartiremos ideas y desarrollaremos nuestra creatividad. Al final del proyecto, seremos capaces de reconocer y construir diferentes cuerpos geométricos en nuestro entorno.</p>\n<p>¿Estáis preparados para empezar? 🚀</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnnge5oh-3jtqyr77m</odePageId>
+      <odeBlockId>block-1775481953518-1fz9tg4kr</odeBlockId>
+      <blockName>¿Qué vamos a aprender?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnnge5oh-3jtqyr77m</odePageId>
+          <odeBlockId>block-1775481953518-1fz9tg4kr</odeBlockId>
+          <odeIdeviceId>idevice-1775481953514-xnak6pm1r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Objetivos:</p>
+<p>- Reconocer diferentes cuerpos geométricos<br />- Construir figuras con materiales reciclados<br />- Trabajar en equipo<br />- Utilizar herramientas digitales.</p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/135954-764370982_tiny.jpg" title="Cuerpos geométrico" width="640" height="360" alt="Imagen de cuerpos geométricos" /><br /></p>
+<p style="text-align: right;"><em>Autor/a: Pixabay</em></p>
+<p style="text-align: right;"><em>Fuente: <a href="https://pixabay.com/es/videos/search/formas%20geometricas/">https://pixabay.com/es/videos/search/formas%20geometricas/</a></em></p>
+<p style="text-align: right;"><em>Licencia: uso libre.</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775481953514-xnak6pm1r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Objetivos:</p>\n<p>- Reconocer diferentes cuerpos geométricos<br />- Construir figuras con materiales reciclados<br />- Trabajar en equipo<br />- Utilizar herramientas digitales.</p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/135954-764370982_tiny.jpg\" title=\"Cuerpos geométrico\" width=\"640\" height=\"360\" alt=\"Imagen de cuerpos geométricos\" /><br /></p>\n<p style=\"text-align: right;\"><em>Autor/a: Pixabay</em></p>\n<p style=\"text-align: right;\"><em>Fuente: <a href=\"https://pixabay.com/es/videos/search/formas%20geometricas/\">https://pixabay.com/es/videos/search/formas%20geometricas/</a></em></p>\n<p style=\"text-align: right;\"><em>Licencia: uso libre.</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnnge5oi-nuj26oo8v</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnnge5oi-nuj26oo8v</odePageId>
+      <odeBlockId>block-1775483744294-d3iccdok1</odeBlockId>
+      <blockName>Creamos y presentamos nuestra ciudad 3D</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnnge5oi-nuj26oo8v</odePageId>
+          <odeBlockId>block-1775483744294-d3iccdok1</odeBlockId>
+          <odeIdeviceId>idevice-1775483744210-u6cwtg9nu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>Nuestro producto final</strong><br />Al finalizar este proyecto, elaboraréis una ciudad en 3D utilizando materiales reciclados, en la que se representen diferentes cuerpos geométricos como cubos, prismas, cilindros o esferas.</p>
+<p style="text-align: center;">Cada grupo seréis el encargado de diseñar y construir sus propios edificios, aplicando los conocimientos adquiridos sobre las formas geométricas.</p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/MAQUETAS-CUERPOS-GEOMETRICOS-2.jpg" title="Ejemplo de maqueta" width="736" height="552" alt="Maqueta" /></p>
+<p style="text-align: right;"><em>Autor: Orientación Andújar.</em></p>
+<p style="text-align: right;"><em>Fuente: <a href="https://www.orientacionandujar.es/2017/02/21/desarrollos-cuerpos-geometricos-plantillas-ideas-maquetas-recursos-ep/#google_vignette">https://www.orientacionandujar.es/2017/02/21/desarrollos-cuerpos-geometricos-plantillas-ideas-maquetas-recursos-ep/#google_vignette</a></em></p>
+<p style="text-align: right;"><em>Licencia: uso libre.</em></p>
+<p style="text-align: center;"><strong>Presentamos nuestro trabajo</strong><br />Una vez construida la ciudad, realizaréis una presentación oral utilizando herramientas digitales, en la que explicaréis:</p>
+<p>¿Qué edificios ha creado?<br />¿Qué cuerpos geométricos ha utilizado?<br />¿Cuáles son sus características?<br />¿Qué materiales reciclados ha empleado?</p>
+<p style="text-align: center;"><strong>💻¿Qué herramientas digitales utilizaremos?</strong><br />Para llevar a cabo esta tarea, utilizaremos diferentes herramientas:</p>
+<p style="text-align: justify;"><strong>Google Drive </strong>→ para crear el guion de la presentación en grupo<br /><strong>VEED.IO</strong> → para editar los vídeos grabados<br /><strong>Google Classroom</strong> → para entregar la tarea<br /><strong>Instagram</strong> → para compartir los trabajos con la comunidad</p>
+<p style="text-align: center;"><strong>🎬 Difundimos nuestro trabajo</strong><br />Los vídeos serán grabados ,editados y posteriormente:</p>
+<p>- Se entregarán en Classroom para su evaluación<br />- Se compartirán en el Instagram del cole.<br /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775483744210-u6cwtg9nu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>Nuestro producto final</strong><br />Al finalizar este proyecto, elaboraréis una ciudad en 3D utilizando materiales reciclados, en la que se representen diferentes cuerpos geométricos como cubos, prismas, cilindros o esferas.</p>\n<p style=\"text-align: center;\">Cada grupo seréis el encargado de diseñar y construir sus propios edificios, aplicando los conocimientos adquiridos sobre las formas geométricas.</p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/MAQUETAS-CUERPOS-GEOMETRICOS-2.jpg\" title=\"Ejemplo de maqueta\" width=\"736\" height=\"552\" alt=\"Maqueta\" /></p>\n<p style=\"text-align: right;\"><em>Autor: Orientación Andújar.</em></p>\n<p style=\"text-align: right;\"><em>Fuente: <a href=\"https://www.orientacionandujar.es/2017/02/21/desarrollos-cuerpos-geometricos-plantillas-ideas-maquetas-recursos-ep/#google_vignette\">https://www.orientacionandujar.es/2017/02/21/desarrollos-cuerpos-geometricos-plantillas-ideas-maquetas-recursos-ep/#google_vignette</a></em></p>\n<p style=\"text-align: right;\"><em>Licencia: uso libre.</em></p>\n<p style=\"text-align: center;\"><strong>Presentamos nuestro trabajo</strong><br />Una vez construida la ciudad, realizaréis una presentación oral utilizando herramientas digitales, en la que explicaréis:</p>\n<p>¿Qué edificios ha creado?<br />¿Qué cuerpos geométricos ha utilizado?<br />¿Cuáles son sus características?<br />¿Qué materiales reciclados ha empleado?</p>\n<p style=\"text-align: center;\"><strong>💻¿Qué herramientas digitales utilizaremos?</strong><br />Para llevar a cabo esta tarea, utilizaremos diferentes herramientas:</p>\n<p style=\"text-align: justify;\"><strong>Google Drive </strong>→ para crear el guion de la presentación en grupo<br /><strong>VEED.IO</strong> → para editar los vídeos grabados<br /><strong>Google Classroom</strong> → para entregar la tarea<br /><strong>Instagram</strong> → para compartir los trabajos con la comunidad</p>\n<p style=\"text-align: center;\"><strong>🎬 Difundimos nuestro trabajo</strong><br />Los vídeos serán grabados ,editados y posteriormente:</p>\n<p>- Se entregarán en Classroom para su evaluación<br />- Se compartirán en el Instagram del cole.<br /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnnge5oi-nuj26oo8v</odePageId>
+      <odeBlockId>block-1775484524709-piaou1ck4</odeBlockId>
+      <blockName>Recursos que utilizaremos</blockName>
+      <iconName>technology</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnnge5oi-nuj26oo8v</odePageId>
+          <odeBlockId>block-1775484524709-piaou1ck4</odeBlockId>
+          <odeIdeviceId>idevice-1775484524706-jy8dm0jjd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A lo largo del proyecto utilizaremos diferentes recursos digitales que nos ayudarán a aprender y a realizar nuestras tareas.</p>
+<p>Puedes acceder a ellos en el siguiente muro colaborativo:</p>
+<p><a href="https://padlet.com/gcrujim930/proyecto-de-la-maqueta-geom-trica-2b2ljmkho5ojxa4v" title="">https://padlet.com/gcrujim930/proyecto-de-la-maqueta-geom-trica-2b2ljmkho5ojxa4v</a></p>
+<p>En este espacio encontrarás vídeos, imágenes y materiales que te ayudarán a comprender mejor los cuerpos geométricos y a realizar tu proyecto.</p>
+<p style="text-align: right;"><em>Este recurso ha sido seleccionado para facilitar el aprendizaje autónomo del alumnado y atender a la diversidad del aula.</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775484524706-jy8dm0jjd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A lo largo del proyecto utilizaremos diferentes recursos digitales que nos ayudarán a aprender y a realizar nuestras tareas.</p>\n<p>Puedes acceder a ellos en el siguiente muro colaborativo:</p>\n<p><a href=\"https://padlet.com/gcrujim930/proyecto-de-la-maqueta-geom-trica-2b2ljmkho5ojxa4v\" title=\"\">https://padlet.com/gcrujim930/proyecto-de-la-maqueta-geom-trica-2b2ljmkho5ojxa4v</a></p>\n<p>En este espacio encontrarás vídeos, imágenes y materiales que te ayudarán a comprender mejor los cuerpos geométricos y a realizar tu proyecto.</p>\n<p style=\"text-align: right;\"><em>Este recurso ha sido seleccionado para facilitar el aprendizaje autónomo del alumnado y atender a la diversidad del aula.</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnnge5oj-tu50cxhgc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnnge5oj-tu50cxhgc</odePageId>
+      <odeBlockId>block-1775485091256-ey0syplc5</odeBlockId>
+      <blockName>Así trabajamos nuestro proyecto</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnnge5oj-tu50cxhgc</odePageId>
+          <odeBlockId>block-1775485091256-ey0syplc5</odeBlockId>
+          <odeIdeviceId>idevice-1775485091253-n4c65bo7z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A lo largo de este proyecto realizaremos diferentes actividades organizadas en sesiones. En ellas aprenderemos sobre los cuerpos geométricos mediante la investigación, la creación y el uso de herramientas digitales.</p>
+<p></p>
+<p>La siguiente línea temporal muestra la organización de las sesiones y las actividades que se llevarán a cabo durante el desarrollo del proyecto.</p>
+<p><img src="{{context_path}}/content/resources/Cartel Línea de tiempo Cronología Temporal Geométrico Sencillo Azul Turquesa.png" title="Línea temporal" width="1366" height="1932" alt="Línea temporal de la sda" /></p>
+<p style="text-align: right;"><em>Imagen creada de Canva.</em></p>
+<p style="text-align: justify;"></p>
+<p style="text-align: center;"><strong>¿Qué haremos en cada sesión?</strong><br />A lo largo del proyecto:</p>
+<ul>
+<li>Descubriremos los cuerpos geométricos y sus características</li>
+<li>Investigaremos utilizando recursos digitales</li>
+<li>Diseñaremos nuestra propia ciudad 3D</li>
+<li>Construiremos figuras con materiales reciclados</li>
+<li>Prepararemos una presentación digital</li>
+<li>Expondremos nuestro trabajo al resto de la clase</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775485091253-n4c65bo7z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A lo largo de este proyecto realizaremos diferentes actividades organizadas en sesiones. En ellas aprenderemos sobre los cuerpos geométricos mediante la investigación, la creación y el uso de herramientas digitales.</p>\n<p></p>\n<p>La siguiente línea temporal muestra la organización de las sesiones y las actividades que se llevarán a cabo durante el desarrollo del proyecto.</p>\n<p><img src=\"{{context_path}}/content/resources/Cartel Línea de tiempo Cronología Temporal Geométrico Sencillo Azul Turquesa.png\" title=\"Línea temporal\" width=\"1366\" height=\"1932\" alt=\"Línea temporal de la sda\" /></p>\n<p style=\"text-align: right;\"><em>Imagen creada de Canva.</em></p>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: center;\"><strong>¿Qué haremos en cada sesión?</strong><br />A lo largo del proyecto:</p>\n<ul>\n<li>Descubriremos los cuerpos geométricos y sus características</li>\n<li>Investigaremos utilizando recursos digitales</li>\n<li>Diseñaremos nuestra propia ciudad 3D</li>\n<li>Construiremos figuras con materiales reciclados</li>\n<li>Prepararemos una presentación digital</li>\n<li>Expondremos nuestro trabajo al resto de la clase</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnnge5oj-tu50cxhgc</odePageId>
+      <odeBlockId>block-1775485768457-b0wxr5xep</odeBlockId>
+      <blockName>Actividad destacada: Construimos un cuerpo geométrico</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnnge5oj-tu50cxhgc</odePageId>
+          <odeBlockId>block-1775485768457-b0wxr5xep</odeBlockId>
+          <odeIdeviceId>idevice-1775485768454-m7dph91m6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El alumnado, organizado en grupos, construirá un cuerpo geométrico (cubo, prisma, cilindro, etc.) utilizando materiales reciclados.</p>
+<p>Durante la actividad deberán:</p>
+<ul>
+<li>Identificar sus elementos (caras, aristas y vértices)</li>
+<li>Explicar qué figura han construido</li>
+<li>Relacionarla con objetos reales de su entorno</li>
+</ul>
+<p>Finalmente, cada grupo compartirá su trabajo con el resto de la clase, explicando el proceso seguido.</p>
+<p></p>
+<p></p>
+<p style="text-align: center;"><strong>Durante el desarrollo de las actividades se fomentará el trabajo en equipo, la creatividad y el uso responsable de las tecnologías digitales.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775485768454-m7dph91m6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El alumnado, organizado en grupos, construirá un cuerpo geométrico (cubo, prisma, cilindro, etc.) utilizando materiales reciclados.</p>\n<p>Durante la actividad deberán:</p>\n<ul>\n<li>Identificar sus elementos (caras, aristas y vértices)</li>\n<li>Explicar qué figura han construido</li>\n<li>Relacionarla con objetos reales de su entorno</li>\n</ul>\n<p>Finalmente, cada grupo compartirá su trabajo con el resto de la clase, explicando el proceso seguido.</p>\n<p></p>\n<p></p>\n<p style=\"text-align: center;\"><strong>Durante el desarrollo de las actividades se fomentará el trabajo en equipo, la creatividad y el uso responsable de las tecnologías digitales.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnnge5oj-ls57oz2u7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnnge5oj-ls57oz2u7</odePageId>
+      <odeBlockId>block-1775486431361-jlmntijjn</odeBlockId>
+      <blockName>Recursos para el alumnado</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnnge5oj-ls57oz2u7</odePageId>
+          <odeBlockId>block-1775486431361-jlmntijjn</odeBlockId>
+          <odeIdeviceId>idevice-1775486431358-phw0wrv80</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Recursos para aprender:</strong></p>
+<p>A continuación, encontrarás diferentes recursos que te ayudarán a aprender sobre los cuerpos geométricos y a realizar las actividades del proyecto. En el siguiente padlet encontrarás diversos enlaces de vídeos explicativos, enlaces de acceso a diferentes páginas interesantes e útiles para hacer el proyecto:</p>
+<p>Enlace de padlet:<a href="https://padlet.com/gcrujim930/proyecto-de-la-maqueta-geom-trica-2b2ljmkho5ojxa4v" title="">https://padlet.com/gcrujim930/proyecto-de-la-maqueta-geom-trica-2b2ljmkho5ojxa4v</a></p>
+<p style="text-align: right;"><em><img src="{{context_path}}/content/resources/padlet-2b2ljmkho5ojxa4v.jpeg" title="imagen del padlet" width="359" height="202" alt="Imagen de padlet" style="display: block; margin-left: auto; margin-right: auto;" />Imagen creada del padlet de Gracia María Cruz Jiménez</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775486431358-phw0wrv80","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Recursos para aprender:</strong></p>\n<p>A continuación, encontrarás diferentes recursos que te ayudarán a aprender sobre los cuerpos geométricos y a realizar las actividades del proyecto. En el siguiente padlet encontrarás diversos enlaces de vídeos explicativos, enlaces de acceso a diferentes páginas interesantes e útiles para hacer el proyecto:</p>\n<p>Enlace de padlet:<a href=\"https://padlet.com/gcrujim930/proyecto-de-la-maqueta-geom-trica-2b2ljmkho5ojxa4v\" title=\"\">https://padlet.com/gcrujim930/proyecto-de-la-maqueta-geom-trica-2b2ljmkho5ojxa4v</a></p>\n<p style=\"text-align: right;\"><em><img src=\"{{context_path}}/content/resources/padlet-2b2ljmkho5ojxa4v.jpeg\" title=\"imagen del padlet\" width=\"359\" height=\"202\" alt=\"Imagen de padlet\" style=\"display: block; margin-left: auto; margin-right: auto;\" />Imagen creada del padlet de Gracia María Cruz Jiménez</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnnge5oj-ls57oz2u7</odePageId>
+      <odeBlockId>block-1775486767556-wo0tudl2j</odeBlockId>
+      <blockName>Recursos para el profesorado</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnnge5oj-ls57oz2u7</odePageId>
+          <odeBlockId>block-1775486767556-wo0tudl2j</odeBlockId>
+          <odeIdeviceId>idevice-1775486767504-hycvragee</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Estos recursos están dirigidos al profesorado y facilitan la planificación y desarrollo del proyecto en el aula.</p>
+<p> <strong>Banco de recursos</strong><br />A continuación, se presenta un tablero elaborado con Symbaloo que recoge diferentes páginas web, materiales y herramientas digitales relacionadas con los cuerpos geométricos.</p>
+<p>👉 <a href="https://www.symbaloo.com/embed/shared/AAAABgxCAmsAA42ADs_-GQ==" title="">https://www.symbaloo.com/embed/shared/AAAABgxCAmsAA42ADs_-GQ==</a></p>
+<p>Este recurso permite acceder de forma rápida y organizada a contenidos útiles para trabajar en el aula.</p>
+<p>Además, facilita la organización del contenido y permite al profesorado adaptar el proyecto a las necesidades del alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775486767504-hycvragee","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Estos recursos están dirigidos al profesorado y facilitan la planificación y desarrollo del proyecto en el aula.</p>\n<p> <strong>Banco de recursos</strong><br />A continuación, se presenta un tablero elaborado con Symbaloo que recoge diferentes páginas web, materiales y herramientas digitales relacionadas con los cuerpos geométricos.</p>\n<p>👉 <a href=\"https://www.symbaloo.com/embed/shared/AAAABgxCAmsAA42ADs_-GQ==\" title=\"\">https://www.symbaloo.com/embed/shared/AAAABgxCAmsAA42ADs_-GQ==</a></p>\n<p>Este recurso permite acceder de forma rápida y organizada a contenidos útiles para trabajar en el aula.</p>\n<p>Además, facilita la organización del contenido y permite al profesorado adaptar el proyecto a las necesidades del alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnnge5ok-prrsiin92</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnnge5ok-prrsiin92</odePageId>
+      <odeBlockId>block-1775487380582-w4g9rj729</odeBlockId>
+      <blockName>Evaluamos.</blockName>
+      <iconName>passport</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnnge5ok-prrsiin92</odePageId>
+          <odeBlockId>block-1775487380582-w4g9rj729</odeBlockId>
+          <odeIdeviceId>idevice-1775487380553-2g3sgeagj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>¿Qué criterios utilizaremos para evaluar?</strong><br />La evaluación del proyecto se realizará teniendo en cuenta los criterios de evaluación establecidos para el área de Matemáticas.</p>
+<p>Las diferentes tareas del proyecto están relacionadas con dichos criterios, tal y como se muestra en el siguiente documento:</p>
+<p><a href="https://docs.google.com/document/d/1NWPE8XDsnKsX2Xb3u3k5tkVqQ3Q3uHs1V16pP-kutdw/edit?usp=sharing" title="">https://docs.google.com/document/d/1NWPE8XDsnKsX2Xb3u3k5tkVqQ3Q3uHs1V16pP-kutdw/edit?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775487380553-2g3sgeagj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>¿Qué criterios utilizaremos para evaluar?</strong><br />La evaluación del proyecto se realizará teniendo en cuenta los criterios de evaluación establecidos para el área de Matemáticas.</p>\n<p>Las diferentes tareas del proyecto están relacionadas con dichos criterios, tal y como se muestra en el siguiente documento:</p>\n<p><a href=\"https://docs.google.com/document/d/1NWPE8XDsnKsX2Xb3u3k5tkVqQ3Q3uHs1V16pP-kutdw/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/1NWPE8XDsnKsX2Xb3u3k5tkVqQ3Q3uHs1V16pP-kutdw/edit?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnnge5ok-prrsiin92</odePageId>
+      <odeBlockId>block-1775488560565-vmc3sk7py</odeBlockId>
+      <blockName>¿Cómo evaluamos?</blockName>
+      <iconName>passport</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnnge5ok-prrsiin92</odePageId>
+          <odeBlockId>block-1775488560565-vmc3sk7py</odeBlockId>
+          <odeIdeviceId>idevice-1775488560512-m553vyzsh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>🧩Instrumentos de evaluación</strong><br />Para evaluar el aprendizaje del alumnado se utilizarán diferentes instrumentos que permiten valorar tanto el proceso como el producto final.</p>
+<p>📏<strong> Rúbrica de la maqueta y exposición</strong><br />Se evaluará el producto final (maqueta) y la exposición oral teniendo en cuenta:</p>
+<ul>
+<li>Representación de los cuerpos geométricos</li>
+<li>Identificación de sus propiedades (caras, aristas y vértices)</li>
+<li>Explicación del proceso</li>
+<li>Uso del lenguaje matemático</li>
+<li>Trabajo en equipo</li>
+<li>Uso de herramientas digitales</li>
+</ul>
+<p><a href="https://docs.google.com/document/d/1DXSxn8WXNk0BvxXZ5l_jckKcxKYZ3-LLYhF6j_Xr360/edit?usp=sharing" title="">https://docs.google.com/document/d/1DXSxn8WXNk0BvxXZ5l_jckKcxKYZ3-LLYhF6j_Xr360/edit?usp=sharing</a></p>
+<p style="text-align: center;"><strong>💻 Cuestionario digital</strong><br />Se realizará un cuestionario mediante herramienta digital para comprobar los conocimientos adquiridos sobre los cuerpos geométricos.</p>
+<p>Permitirá obtener resultados inmediatos y detectar dificultades para reforzar el aprendizaje.</p>
+<p style="text-align: center;"><strong>🎯 Autoevaluación del alumnado</strong><br />El alumnado realizará una autoevaluación mediante una diana en la que valorará aspectos como:</p>
+<ul>
+<li>Su participación</li>
+<li>El trabajo en equipo</li>
+<li>El uso de la tecnología</li>
+<li>La comprensión de los contenidos</li>
+<li>Esto permitirá reflexionar sobre su propio aprendizaje y mejorar.</li>
+</ul>
+<p style="text-align: center;"><strong>🔄 Feedback</strong> <br />Se proporcionará retroalimentación continua, tanto oral como escrita, para ayudar al alumnado a mejorar su aprendizaje.</p>
+<p style="text-align: center;"><strong>🌱 Atención a la diversidad</strong><br />La evaluación tendrá en cuenta:</p>
+<ul>
+<li>Diferentes ritmos de aprendizaje</li>
+<li>El proceso, no solo el resultado</li>
+<li>La posibilidad de mejorar tras el feedback recibido</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775488560512-m553vyzsh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>🧩Instrumentos de evaluación</strong><br />Para evaluar el aprendizaje del alumnado se utilizarán diferentes instrumentos que permiten valorar tanto el proceso como el producto final.</p>\n<p>📏<strong> Rúbrica de la maqueta y exposición</strong><br />Se evaluará el producto final (maqueta) y la exposición oral teniendo en cuenta:</p>\n<ul>\n<li>Representación de los cuerpos geométricos</li>\n<li>Identificación de sus propiedades (caras, aristas y vértices)</li>\n<li>Explicación del proceso</li>\n<li>Uso del lenguaje matemático</li>\n<li>Trabajo en equipo</li>\n<li>Uso de herramientas digitales</li>\n</ul>\n<p><a href=\"https://docs.google.com/document/d/1DXSxn8WXNk0BvxXZ5l_jckKcxKYZ3-LLYhF6j_Xr360/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/1DXSxn8WXNk0BvxXZ5l_jckKcxKYZ3-LLYhF6j_Xr360/edit?usp=sharing</a></p>\n<p style=\"text-align: center;\"><strong>💻 Cuestionario digital</strong><br />Se realizará un cuestionario mediante herramienta digital para comprobar los conocimientos adquiridos sobre los cuerpos geométricos.</p>\n<p>Permitirá obtener resultados inmediatos y detectar dificultades para reforzar el aprendizaje.</p>\n<p style=\"text-align: center;\"><strong>🎯 Autoevaluación del alumnado</strong><br />El alumnado realizará una autoevaluación mediante una diana en la que valorará aspectos como:</p>\n<ul>\n<li>Su participación</li>\n<li>El trabajo en equipo</li>\n<li>El uso de la tecnología</li>\n<li>La comprensión de los contenidos</li>\n<li>Esto permitirá reflexionar sobre su propio aprendizaje y mejorar.</li>\n</ul>\n<p style=\"text-align: center;\"><strong>🔄 Feedback</strong> <br />Se proporcionará retroalimentación continua, tanto oral como escrita, para ayudar al alumnado a mejorar su aprendizaje.</p>\n<p style=\"text-align: center;\"><strong>🌱 Atención a la diversidad</strong><br />La evaluación tendrá en cuenta:</p>\n<ul>\n<li>Diferentes ritmos de aprendizaje</li>\n<li>El proceso, no solo el resultado</li>\n<li>La posibilidad de mejorar tras el feedback recibido</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnnge5ol-cfb3anq8o</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnnge5ol-cfb3anq8o</odePageId>
+      <odeBlockId>block-1775489202744-cqqa6utfv</odeBlockId>
+      <blockName>Cuidamos nuestros datos en internet</blockName>
+      <iconName>agreement</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnnge5ol-cfb3anq8o</odePageId>
+          <odeBlockId>block-1775489202744-cqqa6utfv</odeBlockId>
+          <odeIdeviceId>idevice-1775489202740-341hrzvfe</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este proyecto utilizaremos herramientas digitales para crear y compartir nuestro trabajo. Por ello, es muy importante conocer cómo proteger nuestros datos personales y hacer un uso responsable de internet.</p>
+<p>A continuación, encontrarás una serie de recomendaciones para cuidar tu información y respetar la de los demás.</p>
+<p><img src="{{context_path}}/content/resources/Protege tus datos y tus derechos en el cole.png" title="protege tus datos" width="800" height="2000" alt="Imagen para proteger los datos" /></p>
+<p style="text-align: right;"><em>Imagen creada con Canva</em></p>
+<p style="text-align: right;"><em></em></p>
+<p style="text-align: justify;">Es importante recordar que <strong>no debemos compartir datos personales</strong> como nuestro nombre completo, dirección o contraseñas, y que siempre debemos pedir permiso antes de publicar imágenes o vídeos de otras personas.</p>
+<p style="text-align: justify;">En este proyecto, los trabajos del alumnado solo se compartirán con autorización y respetando la privacidad y la seguridad de todos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775489202740-341hrzvfe","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este proyecto utilizaremos herramientas digitales para crear y compartir nuestro trabajo. Por ello, es muy importante conocer cómo proteger nuestros datos personales y hacer un uso responsable de internet.</p>\n<p>A continuación, encontrarás una serie de recomendaciones para cuidar tu información y respetar la de los demás.</p>\n<p><img src=\"{{context_path}}/content/resources/Protege tus datos y tus derechos en el cole.png\" title=\"protege tus datos\" width=\"800\" height=\"2000\" alt=\"Imagen para proteger los datos\" /></p>\n<p style=\"text-align: right;\"><em>Imagen creada con Canva</em></p>\n<p style=\"text-align: right;\"><em></em></p>\n<p style=\"text-align: justify;\">Es importante recordar que <strong>no debemos compartir datos personales</strong> como nuestro nombre completo, dirección o contraseñas, y que siempre debemos pedir permiso antes de publicar imágenes o vídeos de otras personas.</p>\n<p style=\"text-align: justify;\">En este proyecto, los trabajos del alumnado solo se compartirán con autorización y respetando la privacidad y la seguridad de todos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnnge5ol-g451w5jrj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnnge5ol-g451w5jrj</odePageId>
+      <odeBlockId>block-1775487720199-x3j5qhqre</odeBlockId>
+      <blockName>Relación entre tareas y criterios de evaluación</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnnge5ol-g451w5jrj</odePageId>
+          <odeBlockId>block-1775487720199-x3j5qhqre</odeBlockId>
+          <odeIdeviceId>idevice-1775487720170-t8x1doxtb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el siguiente documento se muestra la relación entre las tareas del proyecto y los criterios de evaluación.</p>
+<p>Este documento facilita la aplicación del proyecto en el aula por parte del profesorado. <a href="https://docs.google.com/document/d/1NWPE8XDsnKsX2Xb3u3k5tkVqQ3Q3uHs1V16pP-kutdw/edit?usp=sharing" title="">https://docs.google.com/document/d/1NWPE8XDsnKsX2Xb3u3k5tkVqQ3Q3uHs1V16pP-kutdw/edit?usp=sharing</a></p>
+<p><strong>🧠 Orientaciones didácticas</strong><br />Este proyecto está diseñado para el alumnado de 4º de Educación Primaria dentro del área de Matemáticas, integrando el uso de materiales manipulativos y herramientas digitales.</p>
+<p>Se recomienda:</p>
+<ul>
+<li>Fomentar el trabajo cooperativo</li>
+<li>Acompañar al alumnado durante el uso de herramientas digitales</li>
+<li>Adaptar las actividades según el ritmo de aprendizaje</li>
+<li>Promover la participación activa de todo el alumnado</li>
+</ul>
+<p><strong>🌱 Atención a la diversidad</strong><br />El proyecto permite adaptaciones para atender a la diversidad del aula:</p>
+<ul>
+<li>Apoyo entre iguales</li>
+<li>Uso de recursos visuales y manipulativos</li>
+<li>Flexibilidad en la realización de tareas</li>
+<li>Refuerzo de contenidos cuando sea necesario</li>
+</ul>
+<p><br /></p>
+<p style="text-align: left;"><strong>💡 Recomendaciones para el profesorado</strong><br />- Supervisar el uso de las herramientas digitales<br />- Facilitar ejemplos claros antes de cada actividad<br />- Ofrecer feedback continuo<br />- Valorar tanto el proceso como el resultado final</p>
+<p style="text-align: left;"></p>
+<p style="text-align: left;"></p>
+<p style="text-align: right;"><em>Este documento pretende servir como guía para facilitar la implementación del proyecto en el aula.</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775487720170-t8x1doxtb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el siguiente documento se muestra la relación entre las tareas del proyecto y los criterios de evaluación.</p>\n<p>Este documento facilita la aplicación del proyecto en el aula por parte del profesorado. <a href=\"https://docs.google.com/document/d/1NWPE8XDsnKsX2Xb3u3k5tkVqQ3Q3uHs1V16pP-kutdw/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/1NWPE8XDsnKsX2Xb3u3k5tkVqQ3Q3uHs1V16pP-kutdw/edit?usp=sharing</a></p>\n<p><strong>🧠 Orientaciones didácticas</strong><br />Este proyecto está diseñado para el alumnado de 4º de Educación Primaria dentro del área de Matemáticas, integrando el uso de materiales manipulativos y herramientas digitales.</p>\n<p>Se recomienda:</p>\n<ul>\n<li>Fomentar el trabajo cooperativo</li>\n<li>Acompañar al alumnado durante el uso de herramientas digitales</li>\n<li>Adaptar las actividades según el ritmo de aprendizaje</li>\n<li>Promover la participación activa de todo el alumnado</li>\n</ul>\n<p><strong>🌱 Atención a la diversidad</strong><br />El proyecto permite adaptaciones para atender a la diversidad del aula:</p>\n<ul>\n<li>Apoyo entre iguales</li>\n<li>Uso de recursos visuales y manipulativos</li>\n<li>Flexibilidad en la realización de tareas</li>\n<li>Refuerzo de contenidos cuando sea necesario</li>\n</ul>\n<p><br /></p>\n<p style=\"text-align: left;\"><strong>💡 Recomendaciones para el profesorado</strong><br />- Supervisar el uso de las herramientas digitales<br />- Facilitar ejemplos claros antes de cada actividad<br />- Ofrecer feedback continuo<br />- Valorar tanto el proceso como el resultado final</p>\n<p style=\"text-align: left;\"></p>\n<p style=\"text-align: left;\"></p>\n<p style=\"text-align: right;\"><em>Este documento pretende servir como guía para facilitar la implementación del proyecto en el aula.</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnnge5ol-9t6wuzvsy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnnge5ol-9t6wuzvsy</odePageId>
+      <odeBlockId>block-1775490066463-32whl2eee</odeBlockId>
+      <blockName>Créditos del proyecto</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnnge5ol-9t6wuzvsy</odePageId>
+          <odeBlockId>block-1775490066463-32whl2eee</odeBlockId>
+          <odeIdeviceId>idevice-1775490066461-9u984c1vl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Título del proyecto:</strong><br />Conocemos los cuerpos geométricos</p>
+<p><strong>Autor(es):</strong></p>
+<p>Gracia María Cruz Jiménez – Autor principal y creador de contenidos.</p>
+<p><strong>Descripción:</strong></p>
+<p>Este recurso educativo interactivo está diseñado para 4º de primaria en el área de matemáticas y plástica.<br />Incluye ejercicios, ejemplos prácticos y recursos multimedia para facilitar el aprendizaje.</p>
+<p><br /><strong>Diseño y desarrollo:</strong></p>
+<p>Gracia María Cruz Jiménez – Maquetación y diseño multimedia</p>
+<p><br /><strong>Fuentes y referencias:</strong></p>
+<p>Libros, artículos y recursos educativos utilizados durante el desarrollo del contenido<br />Imágenes y videos obtenidos de fuentes libres de derechos o con licencia Creative Commons<br />Sitios web educativos consultados para complementar la información<br /><strong></strong></p>
+<p><strong>Licencia:</strong></p>
+<p>Este proyecto está publicado bajo Creative Commons Atribución-NoComercial-CompartirIgual (CC BY-NC-SA)<br />Puede compartirse y adaptarse siempre que se reconozca la autoría, no sea con fines comerciales y se comparta con la misma licencia.</p>
+<p>Botón de descarga: <a href="{{context_path}}/content/resources/proyectomaquetacuerposgeometricoselp.elpx" title="proyectomaquetacuerposgeometricoselp.elpx">proyectomaquetacuerposgeometricoselp.elpx</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775490066461-9u984c1vl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Título del proyecto:</strong><br />Conocemos los cuerpos geométricos</p>\n<p><strong>Autor(es):</strong></p>\n<p>Gracia María Cruz Jiménez – Autor principal y creador de contenidos.</p>\n<p><strong>Descripción:</strong></p>\n<p>Este recurso educativo interactivo está diseñado para 4º de primaria en el área de matemáticas y plástica.<br />Incluye ejercicios, ejemplos prácticos y recursos multimedia para facilitar el aprendizaje.</p>\n<p><br /><strong>Diseño y desarrollo:</strong></p>\n<p>Gracia María Cruz Jiménez – Maquetación y diseño multimedia</p>\n<p><br /><strong>Fuentes y referencias:</strong></p>\n<p>Libros, artículos y recursos educativos utilizados durante el desarrollo del contenido<br />Imágenes y videos obtenidos de fuentes libres de derechos o con licencia Creative Commons<br />Sitios web educativos consultados para complementar la información<br /><strong></strong></p>\n<p><strong>Licencia:</strong></p>\n<p>Este proyecto está publicado bajo Creative Commons Atribución-NoComercial-CompartirIgual (CC BY-NC-SA)<br />Puede compartirse y adaptarse siempre que se reconozca la autoría, no sea con fines comerciales y se comparta con la misma licencia.</p>\n<p>Botón de descarga: <a href=\"{{context_path}}/content/resources/proyectomaquetacuerposgeometricoselp.elpx\" title=\"proyectomaquetacuerposgeometricoselp.elpx\">proyectomaquetacuerposgeometricoselp.elpx</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
